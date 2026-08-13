@@ -1,0 +1,21 @@
+Python
+Requests
+BeautifulSoup
+pandas
+SQLite
+SQLAlchemy
+SQL
+pandas
+NumPy
+Seaborn
+Matplotlib
+scikit-learn
+Sentence Transformers
+all-MiniLM-L6-v2
+ChromaDB
+LangGraph
+LangChain Core
+Pydantic
+FastAPI
+Uvicorn
+Docker
