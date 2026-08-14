@@ -1,0 +1,2 @@
+best_params,cv_best_f1,oob_score
+"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 200}",0.7395673818389092,0.8073136427566807

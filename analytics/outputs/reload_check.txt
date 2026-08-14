@@ -1,0 +1,2 @@
+joblib reload check passed. Raw input rows were accepted by the saved end-to-end pipeline.
+sample predictions: [0, 0, 0, 0, 0]

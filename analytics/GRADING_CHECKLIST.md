@@ -1,0 +1,28 @@
+# Submission Checklist
+
+- [x] One raw Titanic load call in `run_all.py`: `sns.load_dataset("titanic")`
+- [x] Required offline fallback: `titanic.csv`
+- [x] Profiling: info, describe, shape, missing percentages
+- [x] Percentage-based missing-value decisions
+- [x] Age/Fare histograms and box plots
+- [x] IQR outlier counts
+- [x] Fare mean/median/mode and skew conclusion
+- [x] Survival by sex, class, and sex+class
+- [x] Exact six-column correlation matrix and heatmap
+- [x] Two strongest absolute correlations identified
+- [x] Four multivariate charts with written interpretations
+- [x] Age/Fare z-score before/after check
+- [x] Stratified train/test split before preprocessing
+- [x] Train-only imputation/encoding/scaling through ColumnTransformer
+- [x] Logistic Regression, Decision Tree, Random Forest
+- [x] Confusion matrices, accuracy, precision, recall, F1, ROC/AUC
+- [x] Decision tree plot with feature/class labels
+- [x] Baseline vs class_weight balanced vs train-only SMOTE
+- [x] Random Forest GridSearchCV and OOB score
+- [x] Multivariate fare regression with MAE/RMSE/R2/Adjusted R2
+- [x] Residual plot and heteroscedasticity conclusion
+- [x] Separate classification and regression metric groups
+- [x] Final classifier recommendation
+- [x] Complete fitted pipeline saved with joblib
+- [x] Reloaded pipeline tested on raw input
+- [x] Executed outputs and figures included

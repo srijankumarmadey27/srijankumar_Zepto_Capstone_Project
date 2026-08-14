@@ -1,0 +1,57 @@
+{
+  "shape": [
+    891,
+    15
+  ],
+  "columns": [
+    "survived",
+    "pclass",
+    "sex",
+    "age",
+    "sibsp",
+    "parch",
+    "fare",
+    "embarked",
+    "class",
+    "who",
+    "adult_male",
+    "deck",
+    "embark_town",
+    "alive",
+    "alone"
+  ],
+  "dtypes": {
+    "survived": "int64",
+    "pclass": "int64",
+    "sex": "object",
+    "age": "float64",
+    "sibsp": "int64",
+    "parch": "int64",
+    "fare": "float64",
+    "embarked": "object",
+    "class": "object",
+    "who": "object",
+    "adult_male": "bool",
+    "deck": "object",
+    "embark_town": "object",
+    "alive": "object",
+    "alone": "bool"
+  },
+  "missing_pct": {
+    "survived": 0.0,
+    "pclass": 0.0,
+    "sex": 0.0,
+    "age": 19.8653,
+    "sibsp": 0.0,
+    "parch": 0.0,
+    "fare": 0.0,
+    "embarked": 0.2245,
+    "class": 0.0,
+    "who": 0.0,
+    "adult_male": 0.0,
+    "deck": 77.2166,
+    "embark_town": 0.2245,
+    "alive": 0.0,
+    "alone": 0.0
+  }
+}

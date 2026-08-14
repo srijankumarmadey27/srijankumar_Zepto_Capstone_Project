@@ -1,0 +1,12 @@
+{
+  "module": "Module 2 \u2014 Analytics Pipeline",
+  "executed": true,
+  "raw_rows": 891,
+  "raw_columns": 15,
+  "cleaned_rows": 889,
+  "best_classifier": "Logistic Regression",
+  "best_f1": 0.734375,
+  "best_auc": 0.8609625668449199,
+  "gridsearch_oob": 0.8073136427566807,
+  "joblib_reload_check": true
+}
